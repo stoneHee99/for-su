@@ -296,20 +296,35 @@ function Ending() {
         initial={{ scale: 0.7, y: 40, opacity: 0 }}
         animate={{ scale: 1, y: 0, opacity: 1, transition: spring }}
         exit={{ scale: 0.92, opacity: 0, transition: { duration: 0.16 } }}
-        className="relative w-full max-w-sm rounded-[30px] bg-white px-7 py-10 text-center shadow-[0_28px_70px_-20px_rgba(74,43,34,0.5)]"
+        className="relative max-h-[85vh] w-full max-w-sm overflow-y-auto rounded-[30px] bg-white px-7 py-8 text-center shadow-[0_28px_70px_-20px_rgba(74,43,34,0.5)]"
       >
-        <div className="text-[44px]">🧡</div>
-        <h2 className="font-display mt-2 text-[26px] text-[color:var(--ink)]">
+        <div className="text-[40px]">🧡</div>
+        <h2 className="font-display mt-1 text-[24px] text-[color:var(--ink)]">
           오늘의 나눔, 여기까지!
         </h2>
-        <p className="mt-3 text-[14px] font-semibold leading-relaxed text-[color:var(--ink-soft)]">
+        <p className="mt-1.5 text-[13px] font-semibold text-[color:var(--ink-soft)]">
           질문 {totalCount}개를 모두 나눴어요.
-          <br />
-          오늘 나눈 이야기가 서로에게 선물이 되었기를 🎁
         </p>
+
+        <div className="mt-5 rounded-2xl bg-[#FFF4E4] px-5 py-5 text-left">
+          <p className="font-display text-center text-[13px] tracking-[0.3em] text-[#FF9A3D]">
+            ─ 마지막 ─
+          </p>
+          <p className="font-display mt-2 break-keep text-center text-[18px] leading-[1.45] text-[color:var(--ink)]">
+            우리가 함께 곧은 길로 가기 위해 실천할 수 있는 방안을 정해보고, 한 달 동안 해봅시다!
+          </p>
+          <p className="mt-3.5 text-center text-[12px] font-bold text-[#FF9A3D]">이런 것들 어때요?</p>
+          <ul className="mt-1.5 space-y-1 text-[13px] font-semibold leading-relaxed text-[color:var(--ink-soft)]">
+            <li className="break-keep">· 혼자 있는 청년에게 인사해보기</li>
+            <li className="break-keep">· 예배 00분 도착해서 준비하기</li>
+            <li className="break-keep">· 불편한 일이 있음에도 불평 먼저 하지 않기</li>
+            <li className="break-keep">· 하루하루 감사한 일을 적어보기 …등등</li>
+          </ul>
+        </div>
+
         <button
           onClick={restart}
-          className="font-display mt-7 w-full rounded-full bg-gradient-to-b from-[#FF7A64] to-[#FF5A4E] py-4 text-[20px] text-white shadow-[0_12px_28px_-10px_rgba(232,72,62,0.7)] transition active:scale-95"
+          className="font-display mt-6 w-full rounded-full bg-gradient-to-b from-[#FF7A64] to-[#FF5A4E] py-4 text-[20px] text-white shadow-[0_12px_28px_-10px_rgba(232,72,62,0.7)] transition active:scale-95"
         >
           처음부터 다시 뽑기
         </button>
